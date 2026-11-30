@@ -1,6 +1,6 @@
 # 🌐 Personal Portfolio Website — Mohit Thapa
 
-**Live Demo:** [mohitthapa09.github.io/Portfolio-website-for-Mohit-Thapa](https://mohitthapa09.github.io/Portfolio-website-for-Mohit-Thapa/)
+**Live Demo:** [mohitthapa09.github.io/Portfolio-website-for-Mohit-Thapa](https://mohit-thapa-portfolio.vercel.app/)
 
 A sleek, responsive, and modern personal portfolio website built with clean HTML5 and CSS3. Designed with a dark-mode aesthetic, vibrant gradients, dynamic smooth scrolling, and custom UI components to showcase academic background, technical skills, machine learning & web projects, and direct contact options.
 
